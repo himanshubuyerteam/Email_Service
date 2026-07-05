@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Sun Jul 05 10:17:46 IST 2026
+@default-repo-proxy-https\://repo.infra.udaan.io/maven/central/.lastUpdated=1783226866344
+af5706226d5dbdce0c5a1ad8cbe128925cc14e95@default-udaan-https\://udmvnrepo.blob.core.windows.net/repo/.lastUpdated=1783226866333
+https\://repo.infra.udaan.io/maven/central/.error=Could not transfer artifact org.springframework.boot\:spring-boot-starter-parent\:pom\:4.1.0 from/to repo-proxy (https\://repo.infra.udaan.io/maven/central)\: repo.infra.udaan.io\: nodename nor servname provided, or not known
+https\://udmvnrepo.blob.core.windows.net/repo/.error=Could not transfer artifact org.springframework.boot\:spring-boot-starter-parent\:pom\:4.1.0 from/to udaan (https\://udmvnrepo.blob.core.windows.net/repo)\: udmvnrepo.blob.core.windows.net\: nodename nor servname provided, or not known
